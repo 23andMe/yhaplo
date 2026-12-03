@@ -2,14 +2,14 @@
 
 import logging
 import time
-from collections.abc import Iterator
+from collections.abc import Generator
 from contextlib import contextmanager
 
 logger = logging.getLogger(__name__)
 
 
 @contextmanager
-def logging_disabled(level: int = logging.INFO) -> Iterator[None]:
+def logging_disabled(level: int = logging.INFO) -> Generator[None, None, None]:
     """Disable log messages at specified level and below.
 
     Parameters
@@ -32,7 +32,7 @@ def logging_disabled(level: int = logging.INFO) -> Iterator[None]:
 
 
 @contextmanager
-def timer(label: str = "Time") -> Iterator[None]:
+def timer(label: str = "Time") -> Generator[None, None, None]:
     """Time an operation.
 
     Parameters

@@ -975,7 +975,7 @@ class Tree:
         try:
             position = int(position_str)
         except ValueError:
-            logger.info(f"\nERROR. Invalid position: {position}\n")
+            logger.info(f"\nERROR. Invalid position: {position_str}\n")
             return True, False
 
         if position in self.multiallelic_old_pos_set:

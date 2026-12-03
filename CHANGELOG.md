@@ -14,6 +14,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 
 ### Fixed
 - Quoted the extras in the README install instructions, which failed under `zsh`
+- Logged an unparsable ISOGG position rather than raising `UnboundLocalError`
 
 [Unreleased]: https://github.com/23andMe/yhaplo/compare/2.1.18...HEAD
 
